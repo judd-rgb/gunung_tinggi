@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gunung Tertinggi Indonesia</title>
+  <link rel="stylesheet" href="css/bootstrap.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f9fa;
+      color: #3a3a3a;
+      scroll-behavior: smooth; /* efek scroll halus */
+    }
+    .hero {
+      text-align: center;
+      padding: 40px 40px;
+      background: linear-gradient(135deg, #000000, #000000);
+      border-radius: 10px;
+      margin: 30px auto;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      font: Arial;
+      color: #f1f1f1;
+    }
+    .hero h2 {
+      font-weight: 600;
+    }
+    .section {
+      padding: 60px 20px;
+    }
+    .card {
+      border-radius: 12px;
+      transition: transform 0.2s ease-in-out;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      border-bottom: 4px solid #0066ff;
+    }
+    h1 {
+            border-bottom: 4px solid #0066ff
+    }
+    footer {
+      background-color: #f1f1f1;
+      color: #555;
+      padding: 15px 0;
+      text-align: center;
+      margin-top: 50px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#offcanvasNavbar" data-bs-offset="50" tabindex="0">
+  
+  <!-- Navbar Offcanvas (Left Side) -->
+  <nav class="navbar bg-light shadow-sm fixed-top">
+    <div class="container-fluid">
+      <button class="btn btn-outline-secondary" type="button" 
+              data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" 
+              aria-controls="offcanvasNavbar">
+        Menu
+      </button>
+      <a class="navbar-brand ms-3 fw-bold">Gunung Tertinggi di Indonesia</a>
+    </div>
+  </nav>
+
+  <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title">Navigasi</h5>
+      <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="#tentang">Beranda</a></li>
+        <li class="nav-item"><a class="nav-link" href="#gunung">3 Gunung Tertinggi</a></li>
+        <li class="nav-item"><a class="nav-link" href="#lainnya">Lainnya</a></li>
+      </ul>
+    </div>
+  </div>
+  
+  <!-- Tentang Section -->
+  <section class="section container" id="tentang">
+    <h1 class="mb-4 text-center">10 Gunung Tertinggi di Indonesia</h1>
+    <img src="gunung rinjani.png" height="100%" width="103%"><br>
+    <p>Indonesia dikenal sebagai negara yang memiliki banyak pegunungan karena terletak pada jalur Cincin Api Pasifik yang aktif secara tektonik. Deretan pegunungan membentang hampir di seluruh wilayah, mulai dari Sumatra, Jawa, Kalimantan, Sulawesi, hingga Papua. Pegunungan di Indonesia tidak hanya memiliki nilai geologis, tetapi juga menyimpan keindahan alam yang mempesona serta kekayaan flora dan fauna yang beragam. Beberapa gunung bahkan menjadi gunung tertinggi dan terkenal, seperti Gunung Jaya Wijaya (Puncak Carstensz) di Papua, Gunung Kerinci di Sumatra, serta Gunung Semeru di Jawa. Selain itu, pegunungan berperan penting dalam kehidupan masyarakat, baik sebagai sumber air, daerah pertanian, maupun tujuan wisata dan pendakian. Oleh karena itu, pegunungan di Indonesia tidak hanya menjadi kekayaan alam, tetapi juga bagian penting dari identitas dan kehidupan bangsa.<br><br>
+
+    Nah, kamu yang gemar mendaki gunung, apakah sudah tahu mana saja gunung tertinggi di Indonesia? Berikut uraiannya.</p>
+
+  </section>
+  
+  <!-- Card Section -->
+  <section class="section container" id="gunung">
+    <h3 class="mb-4 text-center">3 Gunung Tertinggi di Indonesia</h3>
+    <div class="row justify-content-center g-4">
+      <div class="col-md-4 col-sm-6">
+        <div class="card h-100 shadow-sm">
+          <img src="Puncak Jaya Wijaya.jpg" class="card-img-top" alt="Puncak Jaya">
+          <div class="card-body">
+            <h5 class="card-title">Puncak Jaya</h5>
+            <p class="card-text">Gunung tertinggi di Indonesia dengan ketinggian 4.884 mdpl, terletak di Papua Barat. Merupakan Gunung tertinggi ke-7 di Asia Tenggara.</p>
+            <a href="https://id.wikipedia.org/wiki/Puncak_Jaya" class="btn btn-outline-primary">Lihat Detail</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-md-4 col-sm-6">
+        <div class="card h-100 shadow-sm">
+          <img src="puncak mandala.png" class="card-img-top" alt="Gunung Kerinci">
+          <div class="card-body">
+            <h5 class="card-title">Puncak Mandala</h5>
+            <p class="card-text">Merupakan gunung tertinggi kedua di Indonesia. Memiliki tinggi 4.760 meter di atas permukaan laut. Berlokasi di Papua Pegunungan.</p>
+            <a href="https://id.wikipedia.org/wiki/Puncak_Mandala" class="btn btn-outline-primary">Lihat Detail</a>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-md-4 col-sm-6">
+        <div class="card h-100 shadow-sm">
+          <img src="puncak trikora.png" class="card-img-top" alt="Gunung Rinjani">
+          <div class="card-body">
+            <h5 class="card-title">Puncak Trikora</h5>
+            <p class="card-text">Merupakan gunung yang terdapat di Papua Pegunungan, mempunyai ketinggian 4.751 meter, menjadikannya gunung tertinggi ketiga di Indonesia.</p>
+            <a href="https://id.wikipedia.org/wiki/Puncak_Trikora" class="btn btn-outline-primary">Lihat Detail</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section><br><br><br><br><br>
+  
+  <!-- Gunung Lainnya Section -->
+  <section class="section container" id="lainnya">
+    <h1>Gunung Tertinggi di Indonesia lainnya</h1><br><br>
+        <h5>4. Puncak Idenberg</h5>
+        <p>Puncak yang memiliki ketinggian 4.673 mdpl ini tergabung dalam Pegunungan Jayawijaya.</p>
+        <h5>5. Gunung Yamin</h5>
+        <p>Puncak terakhir tertinggi di Papua dipegang Gunung Yamin setinggi 4.595 mdpl. Untuk mendaki Gunung Yamin diperlukan waktu kurang lebih 3 hari. Gunung ini struktur bebatuan gamping, klastik, dan karang glaciated.</p>
+        <h5>6. Gunung Kerinci</h5>
+        <p>Setinggi 3.805 mdpl. Salah satu puncak impian di Provinsi Jambi. Gunung ini menawarkan pemandangan indah Kota Jambi, Padang, dan Bengkulu. Di belakangnya terdapat gunung tujuh dengan kawah yang sangat indah.</p>
+        <h5>7. Gunung Rinjani</h5>
+        <p>Gunung Rinjani merupakan gunung berapi tertinggi ke-2 setelah Kerinci setinggi 3.726 mdpl. Selain puncaknya, Gunung Rinjani mempunyai daya tarik berupa Danau Segara Anak. Lokasi tersebut dapat ditempuh dari dua jalur resmi pendakian, yakni Senaru dan Sembalun.</p>
+        <h5>8. Gunung Semeru</h5>
+        <p> Gunung dalam kawasan Taman Nasional Bromo Tengger Semeru (TNBTS) ini mempunyai puncak setinggi 3.676 mdpl.</p>
+        <h5>9. Gunung Sanggar</h5>
+        <p>Gunung Sanggar terletak di Nusa Tenggara Barat memiliki ketinggian 3.492 mdpl. Walaupun begitu, Gunung Sanggar akan membawamu pengalaman yang seru layaknya Gunung Rinjani.</p>
+        <h5>10. Gunung Raung</h5>
+        <p>Gunung Raung merupakan gunung berapi kerucut dengan ketinggian 3.344 mdpl yang terletak di ujung timur Pulau Jawa. Spot ini membentang di tiga kabupaten sekaligus, yakni Besuki Jawa Timur, Banyuwangi, Jember, dan Bondowoso.</p>
+
+  </section>
+  
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; Top 10 Gunung Tertinggi di Indonesia by: Juda Benhur Turnip</p>
+    </div>
+  </footer>
+  
+  <script src="js/bootstrap.bundle.js"></script>
+</body>
+</html>
